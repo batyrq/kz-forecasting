@@ -1,0 +1,147 @@
+station_id,city,station_name,station_type,is_automatic,lat,lon,elevation,n_rows,span_days,pm25_valid,pm10_valid,missing_ratio
+8876,Almaty,Almaty,unknown,,43.252855,76.93118,,49076,2044.7916666666667,49076,0,0.5
+2812649,Shamiyeva St.,Shamiyeva St.,unknown,,43.28323,76.92753,,14060,585.7916666666666,14060,0,0.5
+2812565,Kokzhiyek-63,Kokzhiyek-63,unknown,,43.35813,76.9229,,14035,584.75,14035,0,0.5
+2812792,Kotelnikova St.,Kotelnikova St.,unknown,,43.3104,76.94217,,14032,584.625,14032,0,0.5
+2812676,Suiynbay-55,Suiynbay-55,unknown,,43.37664,76.99055,,13990,582.875,0,0,1.0
+2812632,Elaman 105 St.,Elaman 105 St.,unknown,,43.36861,76.94705,,13970,582.0416666666666,13970,0,0.5
+2812576,EkoPost,EkoPost,unknown,,43.24966,76.8056,,12953,539.6666666666666,12953,0,0.5
+2812831,"Road, Almaty Industrial Zone","Road, Almaty Industrial Zone",unknown,,43.31652,76.80429,,12953,539.6666666666666,12953,0,0.5
+2812620,Alatau,Alatau,unknown,,43.17658,76.89771,,12952,539.625,12952,0,0.5
+2812635,Atyrau 54,Atyrau 54,unknown,,43.29678,76.99159,,12952,539.625,12952,0,0.5
+2812651,Kokkainar Micro,Kokkainar Micro,unknown,,43.29076,76.84123,,12952,539.625,12952,0,0.5
+2812687,KBTU,KBTU,unknown,,43.25348,76.94537,,12952,539.625,12952,0,0.5
+2812689,Iliyski trakt,Iliyski trakt,unknown,,43.34158,76.98193,,12952,539.625,12952,0,0.5
+2812690,School 187,School 187,unknown,,43.18579,76.82848,,12952,539.625,12952,0,0.5
+2812691,169 School,169 School,unknown,,43.29713,76.8611,,12952,539.625,12952,0,0.5
+2812716,Ritz Palace,Ritz Palace,unknown,,43.22833,76.96028,,12952,539.625,12952,0,0.5
+2812717,Mamyr-3,Mamyr-3,unknown,,43.21431,76.8555,,12952,539.625,12952,0,0.5
+2812718,Gymnasium 39,Gymnasium 39,unknown,,43.34819,76.8433,,12952,539.625,12952,0,0.5
+2812726,Hospital-7,Hospital-7,unknown,,43.23396,76.80013,,12952,539.625,12952,0,0.5
+2812749,Ryskulova 81,Ryskulova 81,unknown,,43.27865,76.90347,,12952,539.625,12952,0,0.5
+2812751,School 77,School 77,unknown,,43.21846,76.94964,,12952,539.625,12952,0,0.5
+2812753,School 190,School 190,unknown,,43.15476,76.8992,,12952,539.625,12952,0,0.5
+2812769,Nicolas International chain of wineries,Nicolas International chain of wineries,unknown,,43.19365,76.90963,,12952,539.625,12952,0,0.5
+2812775,School 192,School 192,unknown,,43.17203,76.85234,,12952,539.625,12952,0,0.5
+2812784,Respublika 4,Respublika 4,unknown,,43.2368,76.94481,,12952,539.625,12952,0,0.5
+2812809,AsiaFood,AsiaFood,unknown,,43.24283,76.82872,,12952,539.625,12952,0,0.5
+2812826,Zhetysu 47,Zhetysu 47,unknown,,43.29171,76.9898,,12952,539.625,12952,0,0.5
+2812833,DIS-7,DIS-7,unknown,,43.20533,76.77692,,12952,539.625,12952,0,0.5
+2812561,CHP,CHP,unknown,,43.29161,76.80437,,12928,538.625,12928,0,0.5
+2819078,Shkola-Gimnaziya 152,Shkola-Gimnaziya 152,unknown,,43.30173,76.87217,,12765,531.8333333333334,12765,0,0.5
+2819013,Nurly street,Nurly street,unknown,,43.2288,76.77749,,12650,527.0416666666666,12650,0,0.5
+2812563,School 137,School 137,unknown,,43.31676,76.91084,,11846,493.5416666666667,11846,0,0.5
+3243331,Qapparov köşesı (akbota.info),Qapparov köşesı (akbota.info),unknown,,43.210652653212826,76.94650052599252,,10203,425.0833333333333,10203,10203,0.0
+2812756,School 175,School 175,unknown,,43.19957,76.85428,,9164,381.7916666666667,9164,0,0.5
+2812821,School 160,School 160,unknown,,43.33584,76.91287,,8016,333.9583333333333,8016,0,0.5
+3126921,School 186,School 186,unknown,,43.19148,76.80284,,7869,327.8333333333333,7869,0,0.5
+3124030,Ippodrom,Ippodrom,unknown,,43.30778,76.92324,,7021,292.5,7021,0,0.5
+2812550,Almaty Arena,Almaty Arena,unknown,,43.26408,76.81688,,5395,224.75,5395,0,0.5
+2812788,Magnum-273,Magnum-273,unknown,,43.25074,76.82301,,2554,106.375,2554,0,0.5
+2812555,Magnum Besagash,Magnum Besagash,unknown,,43.29222,77.01218,,1729,72.0,1729,0,0.5
+6158096,№182 mektep-gimnaziya,№182 mektep-gimnaziya,unknown,,43.281,76.824,,704,29.291666666666668,704,0,0.5
+6161924,Almaty Arena,Almaty Arena,unknown,,43.2639,76.8193,,639,26.583333333333332,639,0,0.5
+5473573,Roxanne,Roxanne,unknown,,43.245455,76.955559,,556,23.125,556,0,0.5
+6174362,Abai – Seifullin ,Abai – Seifullin ,unknown,,43.241181,76.933831,,391,16.25,391,0,0.5
+6174363,GATOB,GATOB,unknown,,43.2497,76.9458,,391,16.25,391,0,0.5
+6174364,Alma City,Alma City,unknown,,43.2213,76.7846,,391,16.25,391,0,0.5
+6175359,"Talǵar, Gagarin atyndaǵy №8 mektep","Talǵar, Gagarin atyndaǵy №8 mektep",unknown,,43.2938,77.2347,,367,15.25,367,0,0.5
+6175360,"Panfilovo, №33 mektep","Panfilovo, №33 mektep",unknown,,43.3838,77.1163,,367,15.25,367,0,0.5
+6175361,Altai 2,Altai 2,unknown,,43.3503,76.9888,,367,15.25,367,0,0.5
+6175362,AKPTiT kolledj ,AKPTiT kolledj ,unknown,,43.3958,76.9865,,367,15.25,367,0,0.5
+6175363,№170 mektep,№170 mektep,unknown,,43.3364,76.9775,,367,15.25,367,0,0.5
+6175364,№16 äskeri qalaşıq (Süyinbai d.),№16 äskeri qalaşıq (Süyinbai d.),unknown,,43.3695,76.9869,,367,15.25,367,0,0.5
+6175365,№11 orta mektep,№11 orta mektep,unknown,,43.3454,76.9588,,367,15.25,367,0,0.5
+6175366,№31 orta mektep,№31 orta mektep,unknown,,43.3253,76.9676,,367,15.25,367,0,0.5
+6175367,№44 mektep-gimnaziya,№44 mektep-gimnaziya,unknown,,43.3439,77.0072,,367,15.25,367,0,0.5
+6175368,№168 Balabaqşa,№168 Balabaqşa,unknown,,43.3105,76.8742,,367,15.25,367,0,0.5
+6175369,№179 mektep,№179 mektep,unknown,,43.3382,76.8995,,367,15.25,367,0,0.5
+6175370,"Talǵar, ortalyq aýdandyq aýrýhana ","Talǵar, ortalyq aýdandyq aýrýhana ",unknown,,43.3175,77.2293,,367,15.25,367,0,0.5
+6175371,№128 Balabaqşasy (Şekspir k-si),№128 Balabaqşasy (Şekspir k-si),unknown,,43.3575,76.9354,,367,15.25,367,0,0.5
+6175385,Ainabulaq (Jumabayev k-si) ,Ainabulaq (Jumabayev k-si) ,unknown,,43.3238,76.9111,,366,15.208333333333334,366,0,0.5
+6175386,Jas Qanat,Jas Qanat,unknown,,43.3251,76.9866,,366,15.208333333333334,366,0,0.5
+6175387,Jambyl – Nurmaqov,Jambyl – Nurmaqov,unknown,,43.2452,76.9075,,366,15.208333333333334,366,0,0.5
+6175388,Qazybek bi – Nurmaqov,Qazybek bi – Nurmaqov,unknown,,43.2537,76.9064,,366,15.208333333333334,366,0,0.5
+6175389,Sairan (Ötegen batyr k-si),Sairan (Ötegen batyr k-si),unknown,,43.2414,76.8608,,366,15.208333333333334,366,0,0.5
+6175390,Qalalyq kardiologiya ortalyğı,Qalalyq kardiologiya ortalyğı,unknown,,43.2536,76.9283,,366,15.208333333333334,366,0,0.5
+6175391,Almaty 2 t/zh vokzaly,Almaty 2 t/zh vokzaly,unknown,,43.2734,76.939,,366,15.208333333333334,366,0,0.5
+6175392,№153 mektep-gimnaziya,№153 mektep-gimnaziya,unknown,,43.2209,76.8362,,366,15.208333333333334,366,0,0.5
+6175393,Bökeikhanov – Aerodromnyi t. k-si,Bökeikhanov – Aerodromnyi t. k-si,unknown,,43.274,76.9108,,366,15.208333333333334,366,0,0.5
+6175394,№157 mektep,№157 mektep,unknown,,43.2197,76.8015,,366,15.208333333333334,366,0,0.5
+6175395,№166 litsei,№166 litsei,unknown,,43.2604,76.8725,,366,15.208333333333334,366,0,0.5
+6175396,№151 mektep,№151 mektep,unknown,,43.2811,76.8806,,366,15.208333333333334,366,0,0.5
+6175397,Sairan (Qarasai Batyr k-si),Sairan (Qarasai Batyr k-si),unknown,,43.2466,76.8681,,366,15.208333333333334,366,0,0.5
+6175398,№174 mektep-gimnaziya,№174 mektep-gimnaziya,unknown,,43.21574,76.791652,,366,15.208333333333334,366,0,0.5
+6175399,Jetisu 2,Jetisu 2,unknown,,43.2227,76.8467,,366,15.208333333333334,366,0,0.5
+6175400,№154 mektep,№154 mektep,unknown,,43.2509,76.8338,,366,15.208333333333334,366,0,0.5
+6175401,"Aqbulak, 7","Aqbulak, 7",unknown,,43.2427,76.8175,,366,15.208333333333334,366,0,0.5
+6175485,Köktem şipazhaiy,Köktem şipazhaiy,unknown,,43.2018,76.9368,,364,15.125,364,0,0.5
+6175486,Mega Park,Mega Park,unknown,,43.2634,76.9319,,364,15.125,364,0,0.5
+6175487,Ermensai (Juldyz – Ortalyq) ,Ermensai (Juldyz – Ortalyq) ,unknown,,43.168,76.9163,,364,15.125,364,0,0.5
+6175488,"Kókqaınar auyly, №29 mektep","Kókqaınar auyly, №29 mektep",unknown,,43.450782,76.943029,,364,15.125,364,0,0.5
+6175489,Kerei Janibek k-si – Gornyi t.,Kerei Janibek k-si – Gornyi t.,unknown,,43.2362,76.9652,,364,15.125,364,0,0.5
+6175490,"Qyzylqaırat , №19 mektep gimnaziya","Qyzylqaırat , №19 mektep gimnaziya",unknown,,43.303307,77.185303,,364,15.125,364,0,0.5
+6175492,Tastybulaq (Kazgiprozem),Tastybulaq (Kazgiprozem),unknown,,43.1729,76.8154,,364,15.125,364,0,0.5
+6175493,Duman (Arys k-si) ,Duman (Arys k-si) ,unknown,,43.2777,77.0055,,364,15.125,364,0,0.5
+6175494,Asqarov k-si,Asqarov k-si,unknown,,43.1952,76.8645,,364,15.125,364,0,0.5
+6175495,Respublika saraiy,Respublika saraiy,unknown,,43.24293,76.957006,,364,15.125,364,0,0.5
+6175496,Qazaqfilm (Baiydosov k-si),Qazaqfilm (Baiydosov k-si),unknown,,43.1933,76.9035,,364,15.125,364,0,0.5
+6175497,№12 Qalalyq emhana,№12 Qalalyq emhana,unknown,,43.2355,76.9113,,364,15.125,364,0,0.5
+6175498,"QazTSIK, №40 mektep","QazTSIK, №40 mektep",unknown,,43.3782,76.8364,,364,15.125,364,0,0.5
+6175499,"Tuıimebaev auyly, №19 mektep ","Tuıimebaev auyly, №19 mektep ",unknown,,43.4134,76.914,,364,15.125,364,0,0.5
+6175500,№86 mektep-gimnaziya,№86 mektep-gimnaziya,unknown,,43.219879,76.859159,,364,15.125,364,0,0.5
+6175501,SDU,SDU,unknown,,43.208174,76.668446,,364,15.125,364,0,0.5
+6175502,Mamyr 1,Mamyr 1,unknown,,43.2114,76.8434,,364,15.125,364,0,0.5
+6175504,Ońtústik saıabaǵy | MOST hub ,Ońtústik saıabaǵy | MOST hub ,unknown,,43.2103,76.9083,,364,15.125,364,0,0.5
+6175505,№116 mektep,№116 mektep,unknown,,43.2255,76.8685,,364,15.125,364,0,0.5
+6175506,"Baıkent, №10 orta mektep","Baıkent, №10 orta mektep",unknown,,43.474545,76.807185,,364,15.125,364,0,0.5
+6175507,№47 mektep,№47 mektep,unknown,,43.1919,76.9681,,364,15.125,364,0,0.5
+6175508,Almaty oblystyq №1 balalar uyi,Almaty oblystyq №1 balalar uyi,unknown,,43.201,76.9136,,364,15.125,364,0,0.5
+6175509,Qoşmambet orta mektebi,Qoşmambet orta mektebi,unknown,,43.3322,76.6498,,364,15.125,364,0,0.5
+6175510,№190 mektep ,№190 mektep ,unknown,,43.1573,76.9017,,364,15.125,364,0,0.5
+6175511,"Irgeli, orta mektep","Irgeli, orta mektep",unknown,,43.2421,76.7622,,364,15.125,364,0,0.5
+6175512,Ermensai (Araily k-si),Ermensai (Araily k-si),unknown,,43.1885,76.9304,,364,15.125,364,0,0.5
+6175513,Alatau kenti (Jetbaev k-si),Alatau kenti (Jetbaev k-si),unknown,,43.3615,77.1367,,364,15.125,364,0,0.5
+6175514,№7 Su Elektr Stansiäsy,№7 Su Elektr Stansiäsy,unknown,,43.1658,76.8962,,364,15.125,364,0,0.5
+6175515,Ortalyq demalys sayabağy,Ortalyq demalys sayabağy,unknown,,43.2645,76.9727,,364,15.125,364,0,0.5
+6175516,Perzenthana (Basenov 2a),Perzenthana (Basenov 2a),unknown,,43.2221,76.8994,,364,15.125,364,0,0.5
+6175517,"Shamalǵan, Tleubaev atyndaǵy mektep","Shamalǵan, Tleubaev atyndaǵy mektep",unknown,,43.374,76.6266,,364,15.125,364,0,0.5
+6175518,"Bereke auyly, Beisebaev atyndaǵy orta mektep","Bereke auyly, Beisebaev atyndaǵy orta mektep",unknown,,43.3711,76.7114,,364,15.125,364,0,0.5
+6175519,"Qaskelen, Belinskiı atyndaǵy mektep","Qaskelen, Belinskiı atyndaǵy mektep",unknown,,43.1952,76.6209,,364,15.125,364,0,0.5
+6175520,Raiymbek - Jangeldin,Raiymbek - Jangeldin,unknown,,43.2714,76.9568,,364,15.125,364,0,0.5
+6175521,Almaty şipazhaiy,Almaty şipazhaiy,unknown,,43.1759,76.8726,,364,15.125,364,0,0.5
+6175522,Rahat Konditerlik fabrikasy,Rahat Konditerlik fabrikasy,unknown,,43.263037,76.957877,,364,15.125,364,0,0.5
+6175523,№200 mektep-gimnaziya,№200 mektep-gimnaziya,unknown,,43.198,76.7905,,364,15.125,364,0,0.5
+6175524,№206 mektep-gimnaziya,№206 mektep-gimnaziya,unknown,,43.208327,76.819198,,364,15.125,364,0,0.5
+6175525,"Ötegen Batyr, №24 litsei","Ötegen Batyr, №24 litsei",unknown,,43.4143,77.0315,,364,15.125,364,0,0.5
+6175526,Qarağaily (Nadirov k-si),Qarağaily (Nadirov k-si),unknown,,43.1833,76.8416,,364,15.125,364,0,0.5
+6175527,"Isaevo auyly, Isaeva atyndaǵy mektep","Isaevo auyly, Isaeva atyndaǵy mektep",unknown,,43.4012,76.7513,,364,15.125,364,0,0.5
+6175528,Samal 1,Samal 1,unknown,,43.2358,76.9518,,364,15.125,364,0,0.5
+6175529,Baitursynov k-si,Baitursynov k-si,unknown,,43.231494,76.934146,,364,15.125,364,0,0.5
+6175530,Zharokov - Mynbayev st.,Zharokov - Mynbayev st.,unknown,,43.2374,76.8995,,364,15.125,364,0,0.5
+6175531,Almalybaq,Almalybaq,unknown,,43.222398,76.678183,,364,15.125,364,0,0.5
+6175532,Zhambyl,Zhambyl,unknown,,43.2734,76.6685,,364,15.125,364,0,0.5
+6175533,Medeu,Medeu,unknown,,43.1642,77.0494,,364,15.125,364,0,0.5
+6175707,Orbita 1 (Navoi k-si) ,Orbita 1 (Navoi k-si) ,unknown,,43.2035,76.8869,,362,15.041666666666666,362,0,0.5
+6175708,№170 Böbekjai balabaqşasy,№170 Böbekjai balabaqşasy,unknown,,43.3115,76.9015,,362,15.041666666666666,362,0,0.5
+6175709,"Belbulak, №32 mektep","Belbulak, №32 mektep",unknown,,43.3121,77.098,,362,15.041666666666666,362,0,0.5
+6175710,Prezident sayabağı,Prezident sayabağı,unknown,,43.1944,76.8876,,362,15.041666666666666,362,0,0.5
+6175711,"Kyrgauyldy auyly, Orta mektep","Kyrgauyldy auyly, Orta mektep",unknown,,43.1793,76.7701,,362,15.041666666666666,362,0,0.5
+6175712,"Tuzdybastau, №13 mektep ","Tuzdybastau, №13 mektep ",unknown,,43.3239,77.0644,,362,15.041666666666666,362,0,0.5
+6175713,"Gūldala, №21 mektep","Gūldala, №21 mektep",unknown,,43.3516,77.0573,,362,15.041666666666666,362,0,0.5
+6175714,Tereńqur ,Tereńqur ,unknown,,43.2179,76.9693,,362,15.041666666666666,362,0,0.5
+6175715,Jañaturmys (Altynsarin k-si),Jañaturmys (Altynsarin k-si),unknown,,43.174919,76.788939,,362,15.041666666666666,362,0,0.5
+6175716,№98 mektep,№98 mektep,unknown,,43.2886,76.9765,,362,15.041666666666666,362,0,0.5
+6175717,Nurtau golf club,Nurtau golf club,unknown,,43.1934,76.8186,,362,15.041666666666666,362,0,0.5
+6175718,Saiyalı (Avtotsón) ,Saiyalı (Avtotsón) ,unknown,,43.3038,76.837,,362,15.041666666666666,362,0,0.5
+6175719,№162 mektep,№162 mektep,unknown,,43.3118,76.9557,,362,15.041666666666666,362,0,0.5
+6175720,№112 mektep,№112 mektep,unknown,,43.2937,76.9154,,362,15.041666666666666,362,0,0.5
+6175721,№171 mektep,№171 mektep,unknown,,43.2718,76.8449,,362,15.041666666666666,362,0,0.5
+6175722,№184 mektep,№184 mektep,unknown,,43.2465,76.7918,,362,15.041666666666666,362,0,0.5
+6175723,№107 mektep,№107 mektep,unknown,,43.2958,76.9374,,362,15.041666666666666,362,0,0.5
+6175503,Narxoz University ,Narxoz University ,unknown,,43.214577,76.871985,,361,15.0,361,0,0.5
+6175837,Duman 2 (Mercur Grad) ,Duman 2 (Mercur Grad) ,unknown,,43.2885,77.004,,360,14.958333333333334,360,0,0.5
+6175491,№163 litsei,№163 litsei,unknown,,43.2204,76.9544,,358,14.875,358,0,0.5
+6142363,Almaty,Almaty,unknown,,43.2269,76.8834,,163,6.75,163,0,0.5
+6186958,"Almaty, Dostyk 300/60","Almaty, Dostyk 300/60",unknown,,43.2226,76.9759,,123,5.083333333333333,123,0,0.5
+6152135,Almaty,Almaty,unknown,,43.232633,76.878267,,2,0.041666666666666664,2,0,0.5
