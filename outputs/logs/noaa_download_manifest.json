@@ -1,0 +1,289 @@
+{
+  "created_at_utc": "2026-03-19T11:08:37+00:00",
+  "dataset": "global-hourly",
+  "source_urls": {
+    "history": "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv",
+    "inventory": "https://www.ncei.noaa.gov/pub/data/noaa/isd-inventory.csv",
+    "api_base": "https://www.ncei.noaa.gov/access/services/data/v1"
+  },
+  "filters": {
+    "station_ids": [],
+    "country_code": "KZ",
+    "min_year": 2018,
+    "max_year": 2024,
+    "bbox": null,
+    "max_stations": 6
+  },
+  "counts": {
+    "history_rows": 29661,
+    "inventory_rows": 154841,
+    "selected_stations": 6,
+    "download_attempts": 42,
+    "downloaded_files": 42,
+    "failed_downloads": 0,
+    "skipped_files": 19,
+    "merged_rows": 136685
+  },
+  "outputs": {
+    "selected_stations_csv": "data\\processed\\noaa_global_hourly\\selected_stations.csv",
+    "merged_observations": "data\\processed\\noaa_global_hourly\\noaa_global_hourly_merged.parquet",
+    "stations_csv": "data\\processed\\noaa_global_hourly\\stations.csv"
+  },
+  "downloaded": [
+    {
+      "station_id": "28676099999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2023.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2024.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2018.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2019.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2020.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2021.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2022.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2023.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28764099999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2024.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2018.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2019.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2020.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2021.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2022.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2023.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28766099999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2024.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2018.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2019.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2020.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2021.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2022.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2023.csv",
+      "status": "downloaded"
+    },
+    {
+      "station_id": "28775199999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28775199999\\28775199999_2024.csv",
+      "status": "downloaded"
+    }
+  ],
+  "failed": [],
+  "skipped": [
+    {
+      "station_id": "38064099999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2018.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2019.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2020.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2021.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2022.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2023.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "38064099999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\38064099999\\38064099999_2024.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2018.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2019.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2020.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2021.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2022.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2023,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2023.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "34581099999",
+      "year": 2024,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\34581099999\\34581099999_2024.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2018,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2018.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2019,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2019.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2020,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2020.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2021,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2021.csv",
+      "reason": "existing"
+    },
+    {
+      "station_id": "28676099999",
+      "year": 2022,
+      "path": "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2022.csv",
+      "reason": "existing"
+    }
+  ]
+}

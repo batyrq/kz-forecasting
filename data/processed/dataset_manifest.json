@@ -1,0 +1,88 @@
+{
+  "built_at_utc": "2026-03-19T11:10:59+00:00",
+  "n_rows": 99556,
+  "n_columns": 16,
+  "sources": {
+    "kazhydromet": {
+      "files_found": 0,
+      "files": []
+    },
+    "noaa_isd": {
+      "files_found": 0,
+      "files": []
+    },
+    "era5_land": {
+      "files_found": 0,
+      "files": []
+    },
+    "gfs": {
+      "files_found": 0,
+      "files": []
+    },
+    "noaa_global_hourly": {
+      "files_found": 42,
+      "files": [
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2018.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2019.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2020.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2021.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2022.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2023.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28676099999\\28676099999_2024.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2018.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2019.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2020.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2021.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2022.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2023.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28764099999\\28764099999_2024.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2018.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2019.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2020.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2021.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2022.csv",
+        "data\\raw\\noaa_global_hourly\\station_year\\28766099999\\28766099999_2023.csv"
+      ]
+    }
+  },
+  "missingness": {
+    "temperature_2m": {
+      "missing_rate": 0.0013861545260958656,
+      "non_null_count": 99418
+    },
+    "precipitation_1h": {
+      "missing_rate": 1.0,
+      "non_null_count": 0
+    },
+    "wind_speed_10m": {
+      "missing_rate": 0.023343645787295593,
+      "non_null_count": 97232
+    },
+    "relative_humidity_2m": {
+      "missing_rate": 1.0,
+      "non_null_count": 0
+    },
+    "surface_pressure": {
+      "missing_rate": 0.22352243963196594,
+      "non_null_count": 77303
+    }
+  },
+  "columns": [
+    "timestamp_utc",
+    "unique_id",
+    "city_name",
+    "station_id",
+    "latitude",
+    "longitude",
+    "elevation",
+    "source",
+    "is_observed",
+    "is_imputed",
+    "missingness_flag",
+    "temperature_2m",
+    "precipitation_1h",
+    "wind_speed_10m",
+    "relative_humidity_2m",
+    "surface_pressure"
+  ]
+}
