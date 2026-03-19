@@ -4,6 +4,8 @@
 
 This pipeline produces weather forecasts and optional ice-risk probabilities for a city or entity. It is designed for a hackathon MVP and emits simple CSV and JSON artifacts that a frontend or backend can consume directly.
 
+The FastAPI wrapper in [`app.py`](/app.py) serves those artifacts at runtime.
+
 ## 2. What the pipeline produces
 
 - Training diagnostics
@@ -18,24 +20,24 @@ This pipeline produces weather forecasts and optional ice-risk probabilities for
 
 ### Metrics
 
-- `output/metrics/leaderboard.csv`
-- `output/metrics/metrics_per_fold.csv`
-- `output/metrics/metrics_summary.csv`
-- `output/metrics/holdout_metrics.csv`
-- `output/metrics/feature_importance.csv`
-- `output/metrics/model_metadata.json`
+- `artifacts/metrics/leaderboard.csv`
+- `artifacts/metrics/metrics_per_fold.csv`
+- `artifacts/metrics/metrics_summary.csv`
+- `artifacts/metrics/holdout_metrics.csv`
+- `artifacts/metrics/feature_importance.csv`
+- `artifacts/metrics/model_metadata.json`
 
 ### Forecasts
 
-- `output/predictions/final_forecast.csv`
-- `output/predictions/final_forecast.json`
-- `output/predictions/ice_predictions.csv`
-- `output/predictions/frontend_forecast_payload.json`
-- `output/predictions/frontend_summary_payload.json`
+- `artifacts/predictions/final_forecast.csv`
+- `artifacts/predictions/final_forecast.json`
+- `artifacts/predictions/ice_predictions.csv`
+- `artifacts/predictions/frontend_forecast_payload.json`
+- `artifacts/predictions/frontend_summary_payload.json`
 
 ### Report
 
-- `output/report.md`
+- `artifacts/report.md`
 
 ## 4. Final forecast schema
 
@@ -107,6 +109,18 @@ If you expose this through a backend, a good response shape is:
 }
 ```
 
+Recommended backend endpoints:
+
+- `GET /health`
+- `GET /summary`
+- `GET /forecast`
+- `POST /predict`
+- `GET /forecast/{entity_id}`
+- `GET /leaderboard`
+- `GET /holdout`
+- `GET /metadata`
+- `GET /report`
+
 ## 7. Mapping outputs to dashboard widgets
 
 ### City summary card
@@ -158,4 +172,3 @@ If you expose this through a backend, a good response shape is:
 - Add entity selector and time-range selector.
 - Add model/version metadata into the UI.
 - Add clearer threshold tuning for the ice risk badge.
-

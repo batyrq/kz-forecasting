@@ -92,6 +92,34 @@ p.benchmark()
 p.forecast()
 ```
 
+## FastAPI deployment
+
+This repo includes a small FastAPI service in [`app.py`](/app.py) that serves the committed forecast and metrics artifacts.
+
+Install dependencies:
+
+```powershell
+py -3 -m pip install -r requirements.txt
+```
+
+Run the API:
+
+```powershell
+py -3 -m uvicorn app:app --reload --host 0.0.0.0 --port 8000
+```
+
+Useful endpoints:
+
+- `GET /health`
+- `GET /summary`
+- `GET /forecast`
+- `POST /predict`
+- `GET /forecast/{entity_id}`
+- `GET /leaderboard`
+- `GET /holdout`
+- `GET /metadata`
+- `GET /report`
+
 ## CLI commands
 
 The script supports these commands:
@@ -120,22 +148,22 @@ This repository also includes a committed training snapshot:
 
 Main outputs:
 
-- `output/metrics/leaderboard.csv`
-- `output/metrics/metrics_per_fold.csv`
-- `output/metrics/metrics_summary.csv`
-- `output/metrics/holdout_metrics.csv`
-- `output/metrics/feature_importance.csv`
-- `output/metrics/model_metadata.json`
-- `output/metrics/recognized_columns.json`
-- `output/metrics/source_availability.json`
-- `output/metrics/missingness_report.csv`
-- `output/predictions/final_forecast.csv`
-- `output/predictions/final_forecast.json`
-- `output/predictions/ice_predictions.csv`
-- `output/predictions/frontend_forecast_payload.json`
-- `output/predictions/frontend_summary_payload.json`
-- `output/figures/*.png`
-- `output/report.md`
+- `artifacts/metrics/leaderboard.csv`
+- `artifacts/metrics/metrics_per_fold.csv`
+- `artifacts/metrics/metrics_summary.csv`
+- `artifacts/metrics/holdout_metrics.csv`
+- `artifacts/metrics/feature_importance.csv`
+- `artifacts/metrics/model_metadata.json`
+- `artifacts/metrics/recognized_columns.json`
+- `artifacts/metrics/source_availability.json`
+- `artifacts/metrics/missingness_report.csv`
+- `artifacts/predictions/final_forecast.csv`
+- `artifacts/predictions/final_forecast.json`
+- `artifacts/predictions/ice_predictions.csv`
+- `artifacts/predictions/frontend_forecast_payload.json`
+- `artifacts/predictions/frontend_summary_payload.json`
+- `artifacts/figures/*.png`
+- `artifacts/report.md`
 
 ## Models compared
 
@@ -180,7 +208,7 @@ For classification tasks, higher is better for F1 and PR-AUC.
 
 The main demo artifact is:
 
-- `output/predictions/final_forecast.csv`
+- `artifacts/predictions/final_forecast.csv`
 
 Recommended columns:
 
@@ -200,13 +228,13 @@ Recommended columns:
 
 If ice-risk output is enabled, use:
 
-- `output/predictions/ice_predictions.csv`
+- `artifacts/predictions/ice_predictions.csv`
 
 ## Frontend/backend integration
 
 The easiest integration path is:
 
-1. backend reads `output/predictions/final_forecast.csv` or `final_forecast.json`
+1. backend reads `artifacts/predictions/final_forecast.csv` or `final_forecast.json`
 2. backend groups records by `entity_id` and `horizon_hours`
 3. frontend renders:
    - city summary cards
