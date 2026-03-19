@@ -241,6 +241,26 @@ Content-Type: application/json
 3. Expose that file through a lightweight API route.
 4. Render the values in the frontend as cards, trend charts, and alert badges.
 
+### FastAPI Deployment
+
+This repository now includes a minimal FastAPI wrapper in [`app.py`](C:/Users/batyr/OneDrive/Документы/coding/hackathons/NIS%20hackathon/Meteorological%20Forecasting/app.py) that serves the latest benchmark forecast artifacts.
+
+Run it locally:
+
+```bash
+uvicorn app:app --host 0.0.0.0 --port 8000 --reload
+```
+
+Useful routes:
+
+- `GET /health`
+- `GET /api/weather/forecast/latest`
+- `GET /api/weather/forecast/{station_id}`
+- `POST /api/weather/forecast`
+- `GET /api/weather/models`
+
+This MVP service is intentionally thin: it exposes the latest saved forecast JSON and model registry so the frontend can integrate immediately while online inference can be added later if needed.
+
 ### UI Ideas
 
 - Next 6h temperature card
