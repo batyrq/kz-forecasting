@@ -1,0 +1,30 @@
+{
+  "observations": {
+    "available": true,
+    "rows": 17568,
+    "date_min": "2024-01-01 00:00:00+00:00",
+    "date_max": "2024-08-31 23:00:00+00:00",
+    "entities": 3
+  },
+  "forecast": {
+    "available": false,
+    "rows": 0,
+    "date_min": null,
+    "date_max": null,
+    "entities": 0
+  },
+  "era5": {
+    "available": false,
+    "rows": 0,
+    "date_min": null,
+    "date_max": null,
+    "entities": 0
+  },
+  "ice_labels": {
+    "available": false,
+    "rows": 0,
+    "date_min": null,
+    "date_max": null,
+    "entities": 0
+  }
+}

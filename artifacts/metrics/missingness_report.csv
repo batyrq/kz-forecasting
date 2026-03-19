@@ -1,0 +1,12 @@
+table,column,missing_count,missing_pct
+observations,datetime,0,0.0
+observations,entity_id,0,0.0
+observations,lat,0,0.0
+observations,lon,0,0.0
+observations,elevation,0,0.0
+observations,temperature,0,0.0
+observations,dew_point,0,0.0
+observations,wind_speed,0,0.0
+observations,wind_dir,0,0.0
+observations,wind_gust,0,0.0
+observations,precipitation,0,0.0

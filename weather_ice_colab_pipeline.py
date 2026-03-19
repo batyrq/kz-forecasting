@@ -304,7 +304,7 @@ def _convert_numeric(df: pd.DataFrame, exclude: Optional[Iterable[str]] = None) 
             continue
         if pd.api.types.is_datetime64_any_dtype(df[c]) or pd.api.types.is_numeric_dtype(df[c]):
             continue
-        df[c] = pd.to_numeric(df[c], errors="ignore")
+        df[c] = pd.to_numeric(df[c], errors="coerce")
     return df
 
 
@@ -710,6 +710,8 @@ def add_spatial_features(df: pd.DataFrame) -> pd.DataFrame:
 def add_forecast_covariate_features(df: pd.DataFrame) -> pd.DataFrame:
     out = df.copy()
     if "selected_forecast_issue_time" in out.columns:
+        out["selected_forecast_issue_time"] = pd.to_datetime(out["selected_forecast_issue_time"], utc=True, errors="coerce")
+        out["datetime"] = pd.to_datetime(out["datetime"], utc=True, errors="coerce")
         out["lead_time_hours"] = (out["datetime"] - out["selected_forecast_issue_time"]).dt.total_seconds() / 3600.0
     else:
         out["lead_time_hours"] = np.nan
@@ -896,7 +898,8 @@ def smape(y_true, y_pred) -> float:
 def regression_metrics(y_true, y_pred) -> Dict[str, float]:
     from sklearn.metrics import mean_absolute_error, mean_squared_error
 
-    return {"mae": float(mean_absolute_error(y_true, y_pred)), "rmse": float(mean_squared_error(y_true, y_pred, squared=False)), "smape": float(smape(y_true, y_pred))}
+    mse = float(mean_squared_error(y_true, y_pred))
+    return {"mae": float(mean_absolute_error(y_true, y_pred)), "rmse": float(np.sqrt(mse)), "smape": float(smape(y_true, y_pred))}
 
 
 def classification_metrics(y_true, y_prob, threshold: float = 0.5) -> Dict[str, float]:
@@ -1242,13 +1245,14 @@ def choose_winners(fold_metrics: pd.DataFrame) -> Dict[str, Dict[str, Any]]:
         grp = g.groupby("model_name", as_index=False)[metric].mean().sort_values(metric, ascending=(task_type == "regression"))
         if grp.empty:
             continue
+        horizon = int(g["horizon"].iloc[0]) if "horizon" in g.columns and g["horizon"].notna().any() else None
         best = grp.iloc[0].to_dict()
         note = "only one model"
         if len(grp) > 1:
             second = grp.iloc[1][metric]
             gap = abs(second - best[metric])
             note = "small difference" if gap <= max(1e-6, abs(best[metric]) * 0.03) else "clear winner"
-        winners[target_col] = {"winner_model": best["model_name"], "metric": metric, "score": float(best[metric]), "note": note, "task_type": task_type}
+        winners[target_col] = {"winner_model": best["model_name"], "metric": metric, "score": float(best[metric]), "note": note, "task_type": task_type, "horizon": horizon}
     return winners
 
 
@@ -1440,7 +1444,7 @@ def forecast_latest(train_df: pd.DataFrame, final_meta: Dict[str, Any]) -> pd.Da
 
 def build_frontend_payloads(forecast_df: pd.DataFrame, holdout_results: pd.DataFrame, mode: str, data: Dict[str, Any], winners: Dict[str, Dict[str, Any]], feature_cols: Dict[str, Any]) -> Tuple[Path, Path]:
     pred_dir = ensure_dir(Path(CONFIG["output_root"]) / "predictions")
-    generated_at = pd.Timestamp.utcnow().tz_localize("UTC").isoformat()
+    generated_at = pd.Timestamp.now(tz="UTC").isoformat()
     entities = []
     if not forecast_df.empty:
         for entity_id, g in forecast_df.groupby("entity_id", dropna=False):
@@ -1696,13 +1700,23 @@ def build_dataset() -> Dict[str, Any]:
         raise FileNotFoundError("build_dataset requires observations. Upload observations.csv/xlsx or configure a usable source first.")
     merged, missingness = preprocess_all(data)
     engineered = engineer_features(merged)
+    engineered = build_weather_targets(engineered, CONFIG["weather_horizons"])
+    if CONFIG.get("task_mode") in {"both", "ice"}:
+        engineered = build_ice_targets(engineered, CONFIG["ice_horizons"])
     metrics_dir = ensure_dir(Path(CONFIG["output_root"]) / "metrics")
     merged.to_csv(metrics_dir / "merged_dataset.csv", index=False)
     engineered.head(2000).to_csv(metrics_dir / "engineered_dataset_preview.csv", index=False)
     missingness.to_csv(metrics_dir / "missingness_report.csv", index=False)
     _save_json(setup["recognized_columns"], metrics_dir / "recognized_columns.json")
     _save_json(setup["source_summary"], metrics_dir / "source_availability.json")
-    return {"data": data, "merged": merged, "engineered": engineered, "missingness": missingness, "recognized_columns": setup["recognized_columns"]}
+    return {
+        "data": data,
+        "merged": merged,
+        "engineered": engineered,
+        "missingness": missingness,
+        "recognized_columns": setup["recognized_columns"],
+        "source_summary": setup["source_summary"],
+    }
 
 
 def benchmark() -> Dict[str, Any]:
@@ -1814,10 +1828,10 @@ def benchmark() -> Dict[str, Any]:
     _save_json(model_metadata, metrics_dir / "model_metadata.json")
     _save_json(model_metadata, model_dir / "model_metadata.json")
 
-    build_frontend_payloads(forecast_df, holdout_results, mode, data, winners, {"feature_columns": list(engineered.columns)})
+    build_frontend_payloads(forecast_df, holdout_results, mode, bundle["data"], winners, {"feature_columns": list(engineered.columns)})
 
     report_path = generate_report(
-        data,
+        bundle["data"],
         merged=engineered,
         missingness=bundle["missingness"],
         recognized_columns=bundle["recognized_columns"],
@@ -1834,7 +1848,7 @@ def benchmark() -> Dict[str, Any]:
         log("Chronos-2 section is optional and currently skipped by default.")
 
     return {
-        "data": data,
+        "data": bundle["data"],
         "merged": bundle["merged"],
         "engineered": engineered,
         "missingness": bundle["missingness"],

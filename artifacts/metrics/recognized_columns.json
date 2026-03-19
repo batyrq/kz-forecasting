@@ -1,0 +1,18 @@
+{
+  "observations": [
+    "datetime",
+    "entity_id",
+    "lat",
+    "lon",
+    "elevation",
+    "temperature",
+    "dew_point",
+    "wind_speed",
+    "wind_dir",
+    "wind_gust",
+    "precipitation"
+  ],
+  "forecast": [],
+  "era5": [],
+  "ice_labels": []
+}

@@ -113,6 +113,11 @@ py -3 weather_ice_colab_pipeline.py benchmark
 The pipeline writes artifacts to `CONFIG["output_root"]`.
 By default this is Colab-friendly, but you can change it for local runs.
 
+This repository also includes a committed training snapshot:
+
+- `data/raw/observations.csv` - the local training dataset used for the latest run
+- `artifacts/` - saved models, metrics, forecasts, and report outputs from that run
+
 Main outputs:
 
 - `output/metrics/leaderboard.csv`
