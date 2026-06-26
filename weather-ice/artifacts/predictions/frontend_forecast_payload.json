@@ -1,0 +1,416 @@
+{
+  "generated_at": "2026-03-19T11:45:46.434454+00:00",
+  "entities": [
+    {
+      "entity_id": "Almaty",
+      "forecasts": [
+        {
+          "horizon_hours": 6,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.03608905993431577,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.023374391869608463,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 24.149666969886997,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 6.214500267777226,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 12,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.027912341759633308,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.017203424247949992,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 28.053925543341343,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 6.74774780890938,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 24,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.07793227444374715,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.02931004293717043,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 18.461355198931866,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 4.539840805044517,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 48,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.8086928472377481,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.12703610323418638,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 17.69816140600247,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 4.287121058738252,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "entity_id": "Astana",
+      "forecasts": [
+        {
+          "horizon_hours": 6,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.258619343215577,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.07492487702687713,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 13.113016839672705,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 12.857429459042752,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 12,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.09889347476286658,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.08873276921053788,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 17.433049249194866,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 14.03798834108143,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 24,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.6914726152242372,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.9381602095784864,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 9.817544944206837,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 11.107018198080478,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 48,
+          "targets": {
+            "precipitation": {
+              "prediction": 0.6523169319759365,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.9790094241823871,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 11.407734543040682,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 9.833555793466198,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "entity_id": "Shymkent",
+      "forecasts": [
+        {
+          "horizon_hours": 6,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.16958203013019219,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.004884353963222249,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 23.17068936386631,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 5.9097261859777,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 12,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.17928638040390582,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.00462853931527704,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 29.44975083520202,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 8.190601929390386,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 24,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.029469783178070724,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.015316503282156184,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 17.436652668507897,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 7.210829799263968,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        },
+        {
+          "horizon_hours": 48,
+          "targets": {
+            "precipitation": {
+              "prediction": -0.09896258819834358,
+              "prediction_type": "value",
+              "unit": "mm",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "precipitation_event": {
+              "prediction": 0.0442087883167685,
+              "prediction_type": "probability",
+              "unit": "binary",
+              "model_name": "logistic_regression",
+              "target_mode": "weak_label"
+            },
+            "temperature_2m": {
+              "prediction": 17.67901589181708,
+              "prediction_type": "value",
+              "unit": "degC",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            },
+            "wind_speed_10m": {
+              "prediction": 7.656343976134205,
+              "prediction_type": "value",
+              "unit": "m/s",
+              "model_name": "ridge",
+              "target_mode": "weak_label"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

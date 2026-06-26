@@ -1,0 +1,44 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Build / coverage
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Project outputs and artifacts
+output/
+outputs/
+artifacts/
+data/
+reports/
+
+# Local scaffolding that should not be committed
+notebooks/
+tests/
+src/
+configs/
+scripts/
+
