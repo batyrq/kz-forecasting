@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "created_at_utc": "2026-03-19T09:25:38+00:00",
+    "data_root": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data",
+    "outputs_root": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\outputs",
+    "expected_raw_dirs": {
+      "kazhydromet": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data\\raw\\kazhydromet",
+      "noaa_isd": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data\\raw\\noaa_isd",
+      "era5_land": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data\\raw\\era5_land",
+      "gfs": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data\\raw\\gfs",
+      "metadata": "C:\\Users\\batyr\\OneDrive\\Документы\\coding\\hackathons\\NIS hackathon\\Meteorological Forecasting\\data\\raw\\metadata"
+    }
+  },
+  "downloads": {
+    "noaa_isd": {
+      "note": "No station ids/years passed, so NOAA download was skipped."
+    },
+    "era5_land": {
+      "available": false,
+      "reason": "CDS API credentials not found. Using local files only."
+    },
+    "gfs": {
+      "note": "GFS download not requested."
+    }
+  },
+  "next_steps": [
+    "Place Kazhydromet files into data/raw/kazhydromet/",
+    "Place ERA5-Land files into data/raw/era5_land/ if using local mode",
+    "Place GFS files into data/raw/gfs/ if using local covariates",
+    "Run: python weather_benchmark.py build_dataset"
+  ]
+}
